@@ -1,3 +1,5 @@
+/*Basic for all pages*/
+
 *{
     margin: 0px;
     padding: 0px;
@@ -9,26 +11,56 @@ body{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
 }
 
-.home-index{
+/*basic strcture for the pages*/
+
+#home-index ,
+#las-cont ,
+#egg-cont ,
+#cow-cont{
     margin:20px auto;
-    width: 700px;
+    width: 1100px;
+    background-color: #FFFFFF
 }
+
+
+
+/*for index*/
 
 .heading-container{
     text-align: center;
     padding: 20px;
     margin-bottom: 10px;
-    color: #333333;
     background-color: #FFFFFF;
-
 }
 
 .ul-container{
-    margin-top: 10px;
+    margin-top: 20px;
     background-color: #FFFFFF;
 }
 
-#las-cont{
-    margin:20px auto;
-    width: 700px;
+/*lasagna*/
+
+.img-head{
+    text-align: center;
+    padding-bottom: 20px;    
+}
+
+h1, h2, h3{
+    color: #C0392B;
+    padding-bottom: 10px;
+}
+
+p , li{
+    color: #333333;
+}
+
+.para-desc, 
+.ul-ingre ,
+.ol-step{
+    padding-bottom: 20px;
+}
+
+.home-page{
+    text-align: center;
+    font-weight: bold;
 }
