@@ -28,4 +28,7 @@ body{
     background-color: #FFFFFF;
 }
 
-
+#las-cont{
+    margin:20px auto;
+    width: 700px;
+}
